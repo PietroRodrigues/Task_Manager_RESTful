@@ -87,7 +87,7 @@ Crie um banco de dados local ou ajuste a URL em `src/main/resources/application.
 Windows:
 
 ```powershell
-`.\\mvnw.cmd spring-boot:run`
+.\mvnw.cmd spring-boot:run
 ```
 
 Linux/macOS:
@@ -102,7 +102,7 @@ Para executar os testes:
 ./mvnw test
 ```
 
-No Windows, use `.`mvnw.cmd test`.
+No Windows, use \`.\mvnw.cmd test\`.
 
 ## Testes e limitações atuais
 
