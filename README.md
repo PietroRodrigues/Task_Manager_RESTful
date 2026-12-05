@@ -1,4 +1,4 @@
-# Task Manager RESTful API
+# Task Manager RESTful — API de gerenciamento de tarefas
 
 API REST simples para gerenciamento de tarefas, desenvolvida com Java e Spring Boot. O projeto implementa operações de criação, consulta, atualização e exclusão de tarefas, com persistência relacional via Spring Data JPA e MySQL.
 
@@ -27,7 +27,7 @@ API REST simples para gerenciamento de tarefas, desenvolvida com Java e Spring B
 - Atualizar uma tarefa existente.
 - Excluir uma tarefa existente.
 
-## API
+## Interface da API
 
 Base local: `http://localhost:8080/tarefas`
 
@@ -40,7 +40,7 @@ Base local: `http://localhost:8080/tarefas`
 | PUT | `/tarefas/{id}` | Atualiza uma tarefa | 200 ou 404 |
 | DELETE | `/tarefas/{id}` | Exclui uma tarefa | 204 ou 404 |
 
-### Exemplo de payload
+### Exemplo de dados enviados
 
 ```json
 {
@@ -82,7 +82,7 @@ Crie um banco de dados local ou ajuste a URL em `src/main/resources/application.
 
 **Atenção:** o arquivo de configuração atual contém usuário e senha de exemplo diretamente no código. Esses valores são apenas para desenvolvimento local; substitua-os por credenciais locais e não publique senhas reais no repositório.
 
-## Executar
+## Execução
 
 Windows:
 
