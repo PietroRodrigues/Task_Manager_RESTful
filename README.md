@@ -5,7 +5,9 @@ API REST simples para gerenciamento de tarefas, desenvolvida com Java e Spring B
 ## Demonstração
 
 <!-- MÍDIA: inserir aqui uma captura do Postman/Insomnia com os endpoints principais em docs/media/task-manager-api.png. -->
+<!-- ![Endpoints da API Task Manager](docs/media/task-manager-api.png) -->
 <!-- MÍDIA: inserir aqui um GIF ou vídeo curto em docs/media/task-manager-demo.gif mostrando criação, listagem, consulta, atualização e exclusão de uma tarefa. -->
+<!-- ![Demonstração da API Task Manager](docs/media/task-manager-demo.gif) -->
 
 ## Tecnologias
 
