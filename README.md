@@ -102,7 +102,7 @@ Para executar os testes:
 ./mvnw test
 ```
 
-No Windows, run .\\mvnw.cmd test.
+No Windows, run .\mvnw.cmd test.
 
 ## Testes e limitações atuais
 
